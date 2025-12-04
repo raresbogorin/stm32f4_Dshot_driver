@@ -1,0 +1,3 @@
+Note
+
+Reference manual cuprinde mai mult perifericele microcontrollerului, iar Programming manual cuprinde lucuri legate de Core si ce este produs de Arm

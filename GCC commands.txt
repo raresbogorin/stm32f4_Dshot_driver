@@ -1,0 +1,5 @@
+arm-none-eabi-gcc -c -mcpu=cortex-m4 -mthumb -mfloat-abi=soft -std=gnu11 -nostdlib -Wall main.c vector.c
+
+arm-none-eabi-gcc -mcpu=cortex-m4 -mthumb -mfloat-abi=soft -std=gnu11 -nostdlib -Wall -T linker.ld main.o vector.o -o main.elf
+
+arm-none-eabi-objcopy -O binary main.elf main.bin
